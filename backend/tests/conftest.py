@@ -66,3 +66,4 @@ def client():
 
     with TestClient(_app) as client:
         yield client
+

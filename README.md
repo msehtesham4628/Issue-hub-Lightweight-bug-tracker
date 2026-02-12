@@ -477,3 +477,4 @@ Built with as a demonstration of full-stack development skills.
 ## � Deployment instructions removed
 
 Per project owner's request, deployment instructions and provider-specific configuration were removed from this README. The repository is prepared for local development and testing; please use your preferred deployment provider and keep secrets out of source control.
+

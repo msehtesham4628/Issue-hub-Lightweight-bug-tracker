@@ -10,3 +10,4 @@ def test_signup_creates_user(client):
     data = resp.json()
     assert data.get("email") == email
     assert "id" in data
+

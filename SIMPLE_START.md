@@ -95,3 +95,4 @@ No PostgreSQL needed! No virtual environments! Just run the setup scripts and st
 ---
 
 **Note**: This uses SQLite for simplicity. For production, you'd want to use PostgreSQL as originally designed.
+

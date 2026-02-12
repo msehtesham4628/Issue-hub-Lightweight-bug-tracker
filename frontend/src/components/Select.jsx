@@ -22,3 +22,4 @@ export default function Select({ label, options, error, className = '', ...props
         </div>
     );
 }
+

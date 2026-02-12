@@ -105,3 +105,4 @@ def needs_rehash(hashed_password: str) -> bool:
     except Exception:
         # If anything goes wrong, don't force a rehash (avoid locking users out)
         return False
+

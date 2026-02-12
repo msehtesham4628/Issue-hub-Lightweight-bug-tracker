@@ -27,3 +27,4 @@ class UserResponse(BaseModel):
     
     # Pydantic v2 config to read from ORM objects
     model_config = ConfigDict(from_attributes=True)
+

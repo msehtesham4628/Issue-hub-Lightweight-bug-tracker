@@ -15,3 +15,4 @@ class Settings(BaseSettings):
     preferred_password_scheme: str = "pbkdf2_sha256"
 
 settings = Settings()
+

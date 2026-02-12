@@ -108,3 +108,4 @@ def add_member(
         "user_name": user.name,
         "user_email": user.email
     }
+

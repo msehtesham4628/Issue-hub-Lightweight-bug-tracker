@@ -152,3 +152,4 @@ npm run preview
    - Assign issues to users
 
 Enjoy using IssueHub! 🚀
+

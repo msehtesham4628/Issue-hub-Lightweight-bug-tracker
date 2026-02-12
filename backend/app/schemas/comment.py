@@ -14,3 +14,4 @@ class CommentResponse(BaseModel):
     author_name: str
     
     model_config = ConfigDict(from_attributes=True)
+

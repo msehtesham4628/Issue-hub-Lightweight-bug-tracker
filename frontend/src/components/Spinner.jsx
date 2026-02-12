@@ -11,3 +11,4 @@ export default function Spinner({ size = 'md' }) {
         </div>
     );
 }
+

@@ -209,3 +209,4 @@ export default function IssueDetail() {
         </div>
     );
 }
+

@@ -26,3 +26,4 @@ def check_maintainer_access(db: Session, user_id: int, project_id: int) -> Proje
             detail="Only project maintainers can perform this action"
         )
     return membership
+

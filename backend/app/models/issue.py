@@ -35,3 +35,4 @@ class Issue(Base):
     reporter = relationship("User", back_populates="reported_issues", foreign_keys=[reporter_id])
     assignee = relationship("User", back_populates="assigned_issues", foreign_keys=[assignee_id])
     comments = relationship("Comment", back_populates="issue", cascade="all, delete-orphan")
+

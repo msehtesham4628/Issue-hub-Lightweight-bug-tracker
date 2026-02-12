@@ -15,3 +15,4 @@ class Project(Base):
     # Relationships
     issues = relationship("Issue", back_populates="project", cascade="all, delete-orphan")
     members = relationship("ProjectMember", back_populates="project", cascade="all, delete-orphan")
+

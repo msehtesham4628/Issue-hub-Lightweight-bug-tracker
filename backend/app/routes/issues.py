@@ -269,3 +269,4 @@ def delete_issue(
     db.commit()
     
     return None
+

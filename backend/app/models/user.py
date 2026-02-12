@@ -18,3 +18,4 @@ class User(Base):
     assigned_issues = relationship("Issue", back_populates="assignee", foreign_keys="Issue.assignee_id")
     comments = relationship("Comment", back_populates="author")
     project_memberships = relationship("ProjectMember", back_populates="user")
+

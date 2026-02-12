@@ -30,3 +30,4 @@ echo "2. Create PostgreSQL database: createdb issuehub"
 echo "3. Run migrations: alembic upgrade head"
 echo "4. (Optional) Seed demo data: python app/seed.py"
 echo "5. Start server: uvicorn app.main:app --reload"
+

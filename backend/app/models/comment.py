@@ -15,3 +15,4 @@ class Comment(Base):
     # Relationships
     issue = relationship("Issue", back_populates="comments")
     author = relationship("User", back_populates="comments")
+
